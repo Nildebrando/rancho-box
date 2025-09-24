@@ -1,0 +1,1 @@
+Place your images in /public, e.g., /public/placeholder.png
